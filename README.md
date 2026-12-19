@@ -24,6 +24,7 @@
 
 ## 📌 Priority Management Repository
 
+<!-- repos:start -->
 <details open>
 <summary><b>🌐 Web / Frontend</b></summary>
 
@@ -71,6 +72,7 @@
 | [furnace-open](https://github.com/taka1156/furnace-open) | Cloudflare infrastructure (Pages, D1, R2, KV, DNS, Workers) managed with Terraform | ![](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/furnace-open?style=flat-square&label=) |
  
 </details>
+<!-- repos:end -->
 
 ---
 

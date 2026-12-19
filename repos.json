@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "sites": "🌐 Sites",
+    "writing & publishing": "✍️ Writing & Publishing",
+    "notes": "📝 Notes",
+    "feeds": "📰 Feeds",
+    "tools": "🧰 Tools",
+    "dev environments": "⚙️ Dev Environments",
+    "infra": "☁️ Infrastructure",
+    "learning": "📚 Learning"
+  },
+  "repos": {
+    "furnace": {
+      "private": true,
+      "description": "Infrastructure management with Terraform",
+      "language": "HCL"
+    }
+  }
+}
