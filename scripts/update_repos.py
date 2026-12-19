@@ -69,7 +69,7 @@ def get_repo(name, token):
 
 
 def language_badge(language):
-    if not language:
+    if not language or language == "other":
         return "![](https://img.shields.io/badge/-other-lightgrey?style=flat-square)"
     if language not in BADGES:
         label = quote(language.replace("-", "--").replace("_", "__"), safe="")
