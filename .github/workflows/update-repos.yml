@@ -1,0 +1,37 @@
+name: Update repository list
+
+on:
+  schedule:
+    - cron: "17 21 * * 0" # Every Sunday at 21:17 UTC (Monday 06:17 JST)
+  workflow_dispatch:
+  push:
+    paths:
+      - repos.json
+      - scripts/update_repos.py
+      - .github/workflows/update-repos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-repos-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Update README.md
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_repos.py
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update repository list" README.md
+          git push

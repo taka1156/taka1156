@@ -1,0 +1,121 @@
+{
+  "sections": {
+    "sites": "🌐 Sites",
+    "writing & publishing": "✍️ Writing & Publishing",
+    "notes": "📝 Notes",
+    "feeds": "📰 Feeds",
+    "tools": "🧰 Tools",
+    "dev environments": "⚙️ Dev Environments",
+    "infra": "☁️ Infrastructure",
+    "learning": "📚 Learning"
+  },
+  "repos": {
+    "furnace": {
+      "private": true,
+      "description": "Infrastructure management with Terraform",
+      "language": "HCL"
+    },
+    "nuxt-portfolio": {
+      "description": "Personal portfolio site"
+    },
+    "webspaces": {
+      "description": "Personal blog built with Next.js (Cloudflare Workers)"
+    },
+    "ogp-card": {
+      "description": "Web tool for working with OGP cards"
+    },
+    "rss-decks-extension": {
+      "description": "Lightweight Chrome extension to view multiple RSS/Atom feeds in one place"
+    },
+    "desktop-layout-planner": {
+      "description": "Web tool for planning desktop layouts"
+    },
+    "memo": {
+      "description": "Collection of illustrated explainer pages (HTML) made with Claude (built with memo-kit)",
+      "language": "Python"
+    },
+    "memo-kit": {
+      "description": "Template kit for publishing Claude-made illustrated explainer pages on GitHub Pages"
+    },
+    "cheatsheet": {
+      "description": "Collection of illustrated cheat sheets (HTML) for specific tools and libraries made with Claude (built with memo-kit)",
+      "language": "Python"
+    },
+    "tool": {
+      "description": "Personal tools collection",
+      "language": "JavaScript"
+    },
+    "teapot": {
+      "description": "A website that refuses to brew coffee (HTTP 418) 🫖",
+      "language": "JavaScript"
+    },
+    "zenn-writing-environment": {
+      "description": "Writing environment for Zenn articles",
+      "language": "other"
+    },
+    "brite": {
+      "description": "CLI that generates search-ready JSON from Markdown frontmatter"
+    },
+    "brite-template": {
+      "description": "Dev Container template with brite pre-installed",
+      "language": "other"
+    },
+    "codespacegen": {
+      "description": "Generates Codespaces environments from a single JSON file"
+    },
+    "codespace-template": {
+      "description": "Template repository for Codespaces",
+      "language": "other"
+    },
+    "bastion-ssh": {
+      "description": "Portable SSH bastion using Dev Containers",
+      "language": "other"
+    },
+    "ansible-practice": {
+      "description": "Ansible practice repository",
+      "language": "Ansible"
+    },
+    "portainer-stack": {
+      "description": "Self-hosted VPS stack with Docker, Portainer, and Cloudflare Tunnel via Ansible",
+      "language": "Ansible"
+    },
+    "furnace-open": {
+      "description": "Cloudflare infrastructure (Pages, D1, R2, KV, DNS, Workers) managed with Terraform",
+      "language": "HCL"
+    },
+    "doc2epub": {
+      "description": "GitHub Actions workflow that converts VitePress / Docusaurus docs into EPUB"
+    },
+    "memo-cf": {
+      "description": "Collection of illustrated explainer pages about Cloudflare services (built with memo-kit)",
+      "language": "Python"
+    },
+    "news": {
+      "description": "Page-flipping reader for JavaScript Weekly, Go Weekly, and other weekly newsletters"
+    },
+    "notion-rss-reader": {
+      "description": "RSS reader that syncs feeds to Notion and shows articles in a React frontend"
+    },
+    "zenn-rss-notifier": {
+      "description": "CLI that posts new Zenn articles from RSS feeds to Discord"
+    },
+    "arch-diagram": {
+      "description": "Service architecture diagram editor with an MCP server for AI"
+    },
+    "quotadash": {
+      "description": "Dashboard for GitHub and Cloudflare usage quotas"
+    },
+    "fake-site-guard-extension": {
+      "description": "Chrome extension that flags hostnames resembling legitimate services"
+    },
+    "codespaces-autosnapshot": {
+      "description": "Codespaces template that automatically backs up working files to WIP branches"
+    },
+    "claude-sandbox": {
+      "description": "Disposable Dev Container / Codespaces environment for running Claude Code"
+    },
+    "github-backup-vault": {
+      "description": "Scheduled backup of my GitHub repositories to Cloudflare R2"
+    }
+  }
+}
