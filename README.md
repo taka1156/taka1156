@@ -126,6 +126,7 @@
 | Repository | About | Language | Updated |
 |---|---|---|---|
 | [ansible-practice](https://github.com/taka1156/ansible-practice) | Ansible practice repository | ![](https://img.shields.io/badge/-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/ansible-practice?style=flat-square&label=) |
+| [p5.js-learning](https://github.com/taka1156/p5.js-learning) | p5.jsフレームワークの学習ページ | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/p5.js-learning?style=flat-square&label=) |
 
 </details>
 <!-- repos:end -->
