@@ -32,8 +32,7 @@
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
-| [webspaces](https://github.com/taka1156/webspaces) | Personal blog built with Next.js (Cloudflare Workers) | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
-| [nuxt-portfolio](https://github.com/taka1156/nuxt-portfolio) | Personal portfolio site | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/nuxt-portfolio?style=flat-square&label=) |
+| [webspaces](https://github.com/taka1156/webspaces) | Personal blog built with Astro (Cloudflare Workers) | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
 | [teapot](https://github.com/taka1156/teapot) | A website that refuses to brew coffee (HTTP 418) 🫖 | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/teapot?style=flat-square&label=) |
 
 </details>
