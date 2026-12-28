@@ -32,7 +32,9 @@
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
-| [webspaces](https://github.com/taka1156/webspaces) | Personal blog built with Astro (Cloudflare Workers) | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
+| [webspaces](https://github.com/taka1156/webspaces) | Personal blog built with Next.js (Cloudflare Workers) | ![](https://img.shields.io/badge/-Astro-lightgrey?style=flat-square) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
+| [nuxt-portfolio](https://github.com/taka1156/nuxt-portfolio) | Personal portfolio site | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/nuxt-portfolio?style=flat-square&label=) |
+| [webspaces-vinext](https://github.com/taka1156/webspaces-vinext) | vinext製の個人ブログサイト。 | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces-vinext?style=flat-square&label=) |
 | [teapot](https://github.com/taka1156/teapot) | A website that refuses to brew coffee (HTTP 418) 🫖 | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/teapot?style=flat-square&label=) |
 
 </details>
@@ -47,6 +49,7 @@
 | [brite-template](https://github.com/taka1156/brite-template) | Dev Container template with brite pre-installed | ![](https://img.shields.io/badge/-other-lightgrey?style=flat-square) | ![](https://img.shields.io/github/last-commit/taka1156/brite-template?style=flat-square&label=) |
 | [zenn-writing-environment](https://github.com/taka1156/zenn-writing-environment) | Writing environment for Zenn articles | ![](https://img.shields.io/badge/-other-lightgrey?style=flat-square) | ![](https://img.shields.io/github/last-commit/taka1156/zenn-writing-environment?style=flat-square&label=) |
 | [ogp-card](https://github.com/taka1156/ogp-card) | Web tool for working with OGP cards | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/ogp-card?style=flat-square&label=) |
+| [mono-kit](https://github.com/taka1156/mono-kit) | UI components in monochrome + one accent, built as Lit Web Components (mk-*), with a storybook-style catalog and an OGP API on Cloudflare Workers. | ![](https://img.shields.io/badge/-TS-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![](https://img.shields.io/github/last-commit/taka1156/mono-kit?style=flat-square&label=) |
 | [doc2epub](https://github.com/taka1156/doc2epub) | GitHub Actions workflow that converts VitePress / Docusaurus docs into EPUB | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/doc2epub?style=flat-square&label=) |
 
 </details>
