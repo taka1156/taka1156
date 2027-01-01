@@ -32,7 +32,7 @@
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
-| [webspaces](https://github.com/taka1156/webspaces) | Personal portfolio and blog built with Next.js (Cloudflare Workers) | ![](https://img.shields.io/badge/-Astro-lightgrey?style=flat-square) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
+| [webspaces](https://github.com/taka1156/webspaces) | Personal portfolio and blog built with Astro + Lit (Cloudflare Workers) | ![](https://img.shields.io/badge/-Astro-lightgrey?style=flat-square) | ![](https://img.shields.io/github/last-commit/taka1156/webspaces?style=flat-square&label=) |
 | [teapot](https://github.com/taka1156/teapot) | A website that refuses to brew coffee (HTTP 418) 🫖 | ![](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![](https://img.shields.io/github/last-commit/taka1156/teapot?style=flat-square&label=) |
 
 </details>
